@@ -1,0 +1,14 @@
+timestamp,ticker,score,status,price,support,resistance,volume_ratio,candle_type,lesson
+2026-06-15T15:57:12,AMD,4,Da osservare,554.5449829101562,192.8699951171875,558.3699951171875,0.21978897261370703,candela verde decisa,"Il grafico di AMD oggi è interessante perché permette di studiare più elementi insieme.
+
+Il prezzo attuale è circa 554.54. Il supporto recente è in area 192.87, mentre la resistenza recente è in area 558.37.
+
+La candela più recente è classificabile come: candela verde decisa.
+
+Il volume è 0.22x rispetto alla media a 20 periodi.
+
+La lezione principale: il prezzo è vicino a una resistenza. Qui bisogna osservare se il mercato rompe con volume o viene respinto.
+
+Indizi rilevati: Trend rialzista: prezzo sopra MA20 e MA20 sopra MA50. Prezzo vicino alla resistenza recente circa 558.37. Volume basso: movimento meno convincente.
+
+Domanda per te: se domani comparisse una candela verde ampia con volume superiore alla media, la tua lettura diventerebbe più rialzista o resteresti prudente?"
